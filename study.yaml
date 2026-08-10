@@ -5,7 +5,7 @@
 studyName: ABTC_OnSlideControls
 
 setName: set01
-DATA_ROOT: /juno/bic/work/shared/Multiomyx/Projects/ABTC/Controls
+DATA_ROOT: /juno/bic/work/shared/Multiomyx/Projects/ABTC-Controls
 
 HALOX_GITVERSION: v10_250616
 
