@@ -7,7 +7,7 @@ studyName: ABTC_OnSlideControls
 setName: set01
 DATA_ROOT: /juno/bic/work/shared/Multiomyx/Projects/ABTC-Controls
 
-HALOX_GITVERSION: project/ABTC
+HALOX_GITVERSION: project/ABTC-Ctrl
 
 #
 # Phase-I metadata file; select version to use
