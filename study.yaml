@@ -5,7 +5,7 @@
 studyName: ABTC_OnSlideControls
 
 setName: set01
-DATA_ROOT: /juno/bic/work/shared/Multiomyx/Projects/ABTC-Controls
+DATA_ROOT: /data1/mellingi/celldive/proj/ABTC/control
 
 HALOX_GITVERSION: project/ABTC-Ctrl
 
@@ -13,20 +13,20 @@ HALOX_GITVERSION: project/ABTC-Ctrl
 # Phase-I metadata file; select version to use
 #
 
-SAMPLES: ${studyName}_Samples__V0
+SAMPLES: ${studyName}_Samples__V1
 MARKERS: ${studyName}_Markers__V0
-FOVS: ${studyName}_FOVs__V0
+FOVS: ${studyName}_FOVs__V1
 CELLTYPES: ${studyName}_CellTypes__V0
 
 #
 # Should not need to modify these
 #
 
-METADATA_DIR: ${DATA_ROOT}/input/meta1/${setName}
+METADATA_DIR: ${DATA_ROOT}/meta
 
-HALOCSV_DIR: ${DATA_ROOT}/input/raw/${setName}/HaloSpreadsheets
+HALOCSV_DIR: ${DATA_ROOT}/halo/HaloSpreadsheets
 
-EXCLUSION_DIR: ${DATA_ROOT}/input/raw/${setName}/HaloCoordinates/Tissue_Layer1
+EXCLUSION_DIR: ${DATA_ROOT}/halo/HaloCoordinates/Tissue_Layer1
 DRIFTDATA_DIR: ${DATA_ROOT}/intermediate/drift/${setName}/drift_summary
 
 
