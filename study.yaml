@@ -13,9 +13,9 @@ HALOX_GITVERSION: project/ABTC-Ctrl
 # Phase-I metadata file; select version to use
 #
 
-SAMPLES: ${studyName}_Samples__V1
+SAMPLES: ${studyName}_Samples__V2
 MARKERS: ${studyName}_Markers__V0
-FOVS: ${studyName}_FOVs__V1
+FOVS: ${studyName}_FOVs__V2
 CELLTYPES: ${studyName}_CellTypes__V0
 
 #
